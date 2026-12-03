@@ -1,0 +1,6 @@
+# Copy this file to android/key.properties and replace the placeholders.
+# Keep android/key.properties and the .jks file private.
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+storeFile=upm-release-key.jks
