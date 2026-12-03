@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Required for offline/LAN fallback:
+      - local API over HTTP (192.168.x.x)
+      - public API over HTTPS
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">upm.padmoasm.com</domain>
+        <domain includeSubdomains="true">upm.mesproject.id</domain>
+        <domain includeSubdomains="true">vpnuc.ddns.net</domain>
+    </domain-config>
+</network-security-config>
